@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 174,
-    "timeDay": 243,
-    "timeWeek": 283,
-    "timeMonth": 241,
+    "timeDay": 150,
+    "timeWeek": 274,
+    "timeMonth": 239,
     "timeYear": 178,
     "dailyMinutesDown": {
       "2026-02-06": 20,
@@ -37,10 +37,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 429,
-    "timeDay": 444,
-    "timeWeek": 460,
+    "timeDay": 202,
+    "timeWeek": 450,
     "timeMonth": 441,
-    "timeYear": 453,
+    "timeYear": 452,
     "dailyMinutesDown": {
       "2026-02-06": 19
     }
@@ -51,16 +51,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tomek.praglowski.com.ico",
     "slug": "tomek-praglowski-com",
     "status": "up",
-    "uptime": "70.62%",
+    "uptime": "70.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 190,
-    "timeDay": 213,
-    "timeWeek": 278,
-    "timeMonth": 249,
-    "timeYear": 184,
+    "timeDay": 230,
+    "timeWeek": 279,
+    "timeMonth": 248,
+    "timeYear": 185,
     "dailyMinutesDown": {
       "2026-04-20": 23
     }
@@ -77,8 +77,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 199,
-    "timeDay": 184,
-    "timeWeek": 237,
+    "timeDay": 216,
+    "timeWeek": 234,
     "timeMonth": 228,
     "timeYear": 196,
     "dailyMinutesDown": {
@@ -97,10 +97,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 517,
-    "timeDay": 227,
-    "timeWeek": 473,
-    "timeMonth": 489,
-    "timeYear": 399,
+    "timeDay": 182,
+    "timeWeek": 436,
+    "timeMonth": 481,
+    "timeYear": 398,
     "dailyMinutesDown": {
       "2026-04-30": 33,
       "2026-05-10": 99
@@ -118,10 +118,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 413,
-    "timeDay": 440,
-    "timeWeek": 571,
-    "timeMonth": 696,
-    "timeYear": 409,
+    "timeDay": 466,
+    "timeWeek": 527,
+    "timeMonth": 543,
+    "timeYear": 410,
     "dailyMinutesDown": {
       "2026-05-19": 31,
       "2026-06-24": 60
