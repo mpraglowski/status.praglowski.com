@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 174,
-    "timeDay": 226,
-    "timeWeek": 244,
-    "timeMonth": 244,
-    "timeYear": 180,
+    "timeDay": 249,
+    "timeWeek": 234,
+    "timeMonth": 246,
+    "timeYear": 181,
     "dailyMinutesDown": {
       "2026-02-06": 20,
       "2026-04-16": 22,
@@ -37,10 +37,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 431,
-    "timeDay": 375,
-    "timeWeek": 437,
-    "timeMonth": 411,
-    "timeYear": 454,
+    "timeDay": 414,
+    "timeWeek": 447,
+    "timeMonth": 413,
+    "timeYear": 455,
     "dailyMinutesDown": {
       "2026-02-06": 19
     }
@@ -51,16 +51,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tomek.praglowski.com.ico",
     "slug": "tomek-praglowski-com",
     "status": "up",
-    "uptime": "70.75%",
+    "uptime": "70.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 193,
-    "timeDay": 280,
-    "timeWeek": 328,
-    "timeMonth": 263,
-    "timeYear": 188,
+    "time": 192,
+    "timeDay": 230,
+    "timeWeek": 330,
+    "timeMonth": 266,
+    "timeYear": 189,
     "dailyMinutesDown": {
       "2026-04-20": 23
     }
@@ -77,10 +77,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 199,
-    "timeDay": 222,
-    "timeWeek": 216,
-    "timeMonth": 225,
-    "timeYear": 198,
+    "timeDay": 244,
+    "timeWeek": 226,
+    "timeMonth": 226,
+    "timeYear": 197,
     "dailyMinutesDown": {
       "2026-03-10": 22
     }
@@ -96,11 +96,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 513,
-    "timeDay": 258,
-    "timeWeek": 257,
-    "timeMonth": 415,
-    "timeYear": 399,
+    "time": 512,
+    "timeDay": 336,
+    "timeWeek": 251,
+    "timeMonth": 412,
+    "timeYear": 400,
     "dailyMinutesDown": {
       "2026-04-30": 33,
       "2026-05-10": 99
@@ -117,11 +117,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 403,
-    "timeDay": 294,
-    "timeWeek": 359,
-    "timeMonth": 462,
-    "timeYear": 411,
+    "time": 402,
+    "timeDay": 192,
+    "timeWeek": 318,
+    "timeMonth": 438,
+    "timeYear": 409,
     "dailyMinutesDown": {
       "2026-05-19": 31,
       "2026-06-24": 60
